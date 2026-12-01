@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  60,
-    "versionName":  "0.2.0-beta.53",
+    "versionCode":  62,
+    "versionName":  "0.2.0-beta.54",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.53/TiviHero-0.2.0-beta.53.apk",
-    "apkBytes":  23535785,
-    "apkSha256":  "e0008b6d9dd6dfbd9c4a6f3de093ae13f8b704f4ba2a9043ca1c3fbcb9226aec",
-    "notes":  "Catalog safety: an empty provider answer no longer empties Movies/Series; catalog jobs take turns (TCL out-of-memory fix).",
-    "publishedAt":  "2026-11-25T20:58:14.9669617+00:00"
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.54/TiviHero-0.2.0-beta.54.apk",
+    "apkBytes":  23554893,
+    "apkSha256":  "694837acfa3a47976e8320320ff982a970ddc156d30c4b22fc44287adc16a91c",
+    "notes":  "Live channels skip a damaged sound frame instead of reconnecting; the freeze notice suggests Extra smooth; TVs that report a wide screen now show normal-size text; the Live channel list keeps three rows below the preview.",
+    "publishedAt":  "2026-12-01T20:05:43.3265915+00:00"
 }
