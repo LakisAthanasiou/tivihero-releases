@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  70,
-    "versionName":  "0.2.0-beta.59",
+    "versionCode":  72,
+    "versionName":  "0.2.0-beta.60",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.59/TiviHero-0.2.0-beta.59.apk",
-    "apkBytes":  23575369,
-    "apkSha256":  "667fb92b40a929e6aa1313261599158a45835ff064709ede9c5a0b8b67b5d8eb",
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.60/TiviHero-0.2.0-beta.60.apk",
+    "apkBytes":  23577713,
+    "apkSha256":  "7b224cb5a14846138f12cb069fbf1db936c768a31a0b6816cc258f5cd6d7c156",
     "notes":  "",
-    "publishedAt":  "2026-12-06T16:28:05.7704659+00:00"
+    "publishedAt":  "2026-12-06T18:13:02.3229304+00:00"
 }
