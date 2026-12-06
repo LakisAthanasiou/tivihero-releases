@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  65,
-    "versionName":  "0.2.0-beta.56",
+    "versionCode":  68,
+    "versionName":  "0.2.0-beta.58",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.56/TiviHero-0.2.0-beta.56.apk",
-    "apkBytes":  23554893,
-    "apkSha256":  "522b5462ac3454f8401cc723ed4aeb1db8aa7daeebdb410c9602b609dd4ea311",
-    "notes":  "",
-    "publishedAt":  "2026-12-05T11:50:29.0198493+00:00"
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.58/TiviHero-0.2.0-beta.58.apk",
+    "apkBytes":  23557029,
+    "apkSha256":  "317e1dde87a3eb35f259f903df18ab8813a28a7f34b4021a544feab36d25c9bd",
+    "notes":  "Behind-the-scenes update work for the Google Play version.",
+    "publishedAt":  "2026-12-06T14:38:34.8232550+00:00"
 }
