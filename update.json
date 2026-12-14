@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  96,
-    "versionName":  "0.2.0-beta.79",
+    "versionCode":  100,
+    "versionName":  "0.2.0-beta.82",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.79/TiviHero-0.2.0-beta.79.apk",
-    "apkBytes":  23720097,
-    "apkSha256":  "bf301ccc5da13a82791258df4ca6bea21d4ac65049fbedf4b20b0c85feebf985",
-    "notes":  "New: Shelves layout for Movies \u0026 Series, with rows for Continue watching, Trending, genres and your categories (Settings \u003e Startup \u0026 menus).\nNew Live guide: more channels on screen, full channel names, smoother scrolling.\nTwo new themes: Claret and Petrol.\nFixes: Series opening slowly after an update.",
-    "publishedAt":  "2026-12-12T20:32:31.4407896+00:00"
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.82/TiviHero-0.2.0-beta.82.apk",
+    "apkBytes":  23723553,
+    "apkSha256":  "732bde94dae1dee8c2564cfc34396963efaade62bd844461b919e3648c26ae8b",
+    "notes":  "Live guide: channels the provider gives no programme info for now use the stored guide. In the Guide, Left and Right on a channel\u0027s programmes move through time; Back returns to the channels.\nFree plan: 90 minutes of playback a day; catch-up, Shelves, the Guide timeline, organizing and most themes are now Premium.\nFixes: the app icon not opening after an update.",
+    "publishedAt":  "2026-12-14T19:05:54.0004585+00:00"
 }
