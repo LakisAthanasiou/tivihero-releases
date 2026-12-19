@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  100,
-    "versionName":  "0.2.0-beta.82",
+    "versionCode":  104,
+    "versionName":  "0.2.0-beta.83",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.82/TiviHero-0.2.0-beta.82.apk",
-    "apkBytes":  23723553,
-    "apkSha256":  "732bde94dae1dee8c2564cfc34396963efaade62bd844461b919e3648c26ae8b",
-    "notes":  "Live guide: channels the provider gives no programme info for now use the stored guide. In the Guide, Left and Right on a channel\u0027s programmes move through time; Back returns to the channels.\nFree plan: 90 minutes of playback a day; catch-up, Shelves, the Guide timeline, organizing and most themes are now Premium.\nFixes: the app icon not opening after an update.",
-    "publishedAt":  "2026-12-14T19:05:54.0004585+00:00"
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.83/TiviHero-0.2.0-beta.83.apk",
+    "apkBytes":  23726645,
+    "apkSha256":  "bb6f4bead46a5ac960df9ed35a871e475ed769e2fdf3693eab8dba89a410dd8f",
+    "notes":  "New: search online for subtitles from the player\u0027s subtitles panel (Greek or English, movies and episodes; Premium). No setup needed. Up to 5 downloads a day per home.\nThe old OpenSubtitles setup file in Settings is removed.\nSubtitles provided by OpenSubtitles.com.",
+    "publishedAt":  "2026-12-19T15:12:34.6074557+00:00"
 }
