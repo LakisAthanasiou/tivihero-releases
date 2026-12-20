@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  104,
-    "versionName":  "0.2.0-beta.83",
+    "versionCode":  108,
+    "versionName":  "0.2.0-beta.86",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.83/TiviHero-0.2.0-beta.83.apk",
-    "apkBytes":  23726645,
-    "apkSha256":  "bb6f4bead46a5ac960df9ed35a871e475ed769e2fdf3693eab8dba89a410dd8f",
-    "notes":  "New: search online for subtitles from the player\u0027s subtitles panel (Greek or English, movies and episodes; Premium). No setup needed. Up to 5 downloads a day per home.\nThe old OpenSubtitles setup file in Settings is removed.\nSubtitles provided by OpenSubtitles.com.",
-    "publishedAt":  "2026-12-19T15:12:34.6074557+00:00"
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.86/TiviHero-0.2.0-beta.86.apk",
+    "apkBytes":  23767085,
+    "apkSha256":  "4d1e8819a5ddcb03ca8ea2d8f46a6c381d55f5c4def76df7c5e7ed1f52e0ed62",
+    "notes":  "A spinning circle now shows while things load, with a short note if it takes longer.\nNew menu entry Get more: what TiviHero can do and where to find it. It can be hidden in Settings \u003e Startup \u0026 menus.\nHome and Live \u003e Organize remind you that you can organize channels from your phone at tivihero.app.\nAdd account and Edit account can now be filled in from your phone.",
+    "publishedAt":  "2026-12-20T19:43:48.8736486+00:00"
 }
