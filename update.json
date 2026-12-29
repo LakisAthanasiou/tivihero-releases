@@ -1,12 +1,12 @@
 {
     "formatVersion":  1,
     "applicationId":  "app.tivihero",
-    "versionCode":  108,
-    "versionName":  "0.2.0-beta.86",
+    "versionCode":  110,
+    "versionName":  "0.2.0-beta.87",
     "minSdk":  26,
-    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.86/TiviHero-0.2.0-beta.86.apk",
-    "apkBytes":  23767085,
-    "apkSha256":  "4d1e8819a5ddcb03ca8ea2d8f46a6c381d55f5c4def76df7c5e7ed1f52e0ed62",
-    "notes":  "A spinning circle now shows while things load, with a short note if it takes longer.\nNew menu entry Get more: what TiviHero can do and where to find it. It can be hidden in Settings \u003e Startup \u0026 menus.\nHome and Live \u003e Organize remind you that you can organize channels from your phone at tivihero.app.\nAdd account and Edit account can now be filled in from your phone.",
-    "publishedAt":  "2026-12-20T19:43:48.8736486+00:00"
+    "apkUrl":  "https://github.com/LakisAthanasiou/tivihero-releases/releases/download/v0.2.0-beta.87/TiviHero-0.2.0-beta.87.apk",
+    "apkBytes":  22374417,
+    "apkSha256":  "d60dc58362ca713a96e9713e6904c39331a1066544776d225368134e77b8d488",
+    "notes":  "New: Try the demo - free films and channels, no provider needed\nAdding your own provider replaces the demo\nSmall clean-ups",
+    "publishedAt":  "2026-12-29T15:18:14.2249161+00:00"
 }
